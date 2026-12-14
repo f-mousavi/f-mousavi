@@ -1,38 +1,36 @@
-Hi, I'm Fatemeh Mousavi 👋
+# Hi, I'm Fatemeh Mousavi 👋
 
-Future AI Engineer | Python Learner | Data & ML Enthusiast
+### Data Science | Machine Learning | WordPress Development
 
-I’m currently learning Python as the foundation of my journey into the world of Data Science, Machine Learning, and eventually Artificial Intelligence.
-My focus right now is building strong programming skills, creating small projects, and preparing myself for advanced AI topics.
+🎓 Applied Mathematics Graduate — Shiraz University  
+📊 Junior Data Analyst  
+🌱 Data Science Bootcamp — Daneshkar  
 
-🚀 What I'm Working On
+## 👩‍💻 About Me
 
-Learning and practicing Python
+Passionate about data, mathematics, and technology.
+I enjoy turning raw data into meaningful insights,
+solving real-world problems, and building data-driven solutions.
 
-Building beginner-friendly projects
+## 🛠️ Tech Stack
 
-Strengthening problem-solving skills
+**Data & ML:** Python • SQL • Pandas • NumPy • Scikit-learn  
+**Visualization:** Matplotlib • Seaborn • Power BI (Basic)  
+**Web Scraping:** BeautifulSoup • Selenium • Scrapy • Playwright  
+**Web Development:** WordPress • Elementor • WooCommerce  
+**Tools:** Git • GitHub • Jupyter • VS Code  
 
-Preparing to enter Data Analysis & Machine Learning
+## 🚀 Projects
 
-🎯 My Goals
+- 🏥 Medical Article Extraction — Doctor 115
+- 🎾 Tennis Match Data Analysis
+- 🏠 House Prices Data Analysis
 
-Master Python and core computer science concepts
+## 💌 Let's Connect
 
-Learn Data Analysis, Machine Learning, and Deep Learning
+[LinkedIn](https://www.linkedin.com/in/f-mousavi/) | 
+[Email](mailto:seydemousavi@gmail.com)
 
-Build real-world AI projects
+---
 
-Become a professional AI Engineer
-
-Create a strong portfolio and start freelance work in the future
-
-📚 Currently Learning
-
-Python (functions, OOP, modules, files)
-
-Algorithms & logical thinking
-
-🌐 Connect With Me
-
-LinkedIn: linkedin.com/in/f-mousavi
+✨ *Turning curiosity into code and data into insights.*
